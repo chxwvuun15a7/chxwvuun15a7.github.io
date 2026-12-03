@@ -1,0 +1,1092 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>影音资源中文字幕在线_高清影视资源中文字幕观看_专业影音内容社区</title>
+<meta name="description" content="映幕视频官方网站，专注影音资源中文字幕在线体验，提供高清正版影视内容、专业字幕与创作者社区，值得信赖的影音内容平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Cpath d='M20 18h24v6H20zm0 11h24v6H20zm0 11h16v6H20z' fill='%23ff4d5a'/%3E%3Ccircle cx='46' cy='46' r='10' fill='%23ffffff'/%3E%3Cpath d='M43 41l8 5-8 5z' fill='%230f172a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0f172a;
+  --ink-2:#2b3448;
+  --muted:#6a7387;
+  --line:#e3e6ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --accent:#ff4d5a;
+  --accent-soft:#ffe8ea;
+  --accent-2:#2f6bff;
+  --radius:16px;
+  --shadow:0 12px 30px rgba(15,23,42,.08);
+  --sticky-h:112px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{margin:0;line-height:1.35}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+section{scroll-margin-top:var(--sticky-h)}
+
+/* ---------- 吸顶公告 + 页头 ---------- */
+.sticky-zone{position:sticky;top:0;z-index:60}
+.announce{
+  background:linear-gradient(90deg,#0f172a 0%,#1b2540 55%,#262f4d 100%);
+  color:#e8ecf7;
+  font-size:13.5px;
+}
+.announce .wrap{
+  display:flex;align-items:center;gap:12px;
+  min-height:42px;padding:6px 0;
+}
+.announce .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:0 0 auto;box-shadow:0 0 0 4px rgba(255,77,90,.22)}
+.announce .txt{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.announce .txt b{color:#ffd9dc;font-weight:600}
+.announce .txt .sep{color:#556084;margin:0 8px}
+.announce a.more{flex:0 0 auto;color:#ffd9dc;font-size:12.5px;border-bottom:1px dashed rgba(255,217,220,.5);padding-bottom:1px}
+
+.header{background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header .wrap{display:flex;align-items:center;gap:24px;min-height:68px;flex-wrap:wrap;padding:8px 0}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand .logo{
+  width:40px;height:40px;border-radius:11px;background:var(--ink);
+  display:grid;place-items:center;color:#fff;font-weight:800;font-size:17px;letter-spacing:.5px;position:relative;overflow:hidden;
+}
+.brand .logo::after{content:"";position:absolute;right:-6px;bottom:-6px;width:18px;height:18px;border-radius:50%;background:var(--accent)}
+.brand .name{font-size:19px;font-weight:800;letter-spacing:1px}
+.brand .name small{display:block;font-size:10.5px;font-weight:500;color:var(--muted);letter-spacing:2.4px;line-height:1.1}
+.nav{display:flex;gap:4px;flex:1;min-width:0;flex-wrap:wrap}
+.nav a{padding:8px 12px;border-radius:9px;font-size:14.5px;color:var(--ink-2);white-space:nowrap}
+.nav a:hover{background:#f0f3fa;color:var(--accent-2)}
+.nav a.on{color:var(--accent);font-weight:600;background:var(--accent-soft)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search{display:flex;align-items:center;background:#f1f3f9;border:1px solid transparent;border-radius:10px;padding:6px 10px;gap:8px;transition:.2s}
+.search:focus-within{border-color:var(--accent);background:#fff;box-shadow:0 0 0 3px rgba(255,77,90,.12)}
+.search input{border:0;background:transparent;outline:0;font-size:14px;width:168px;color:var(--ink)}
+.search button{border:0;background:transparent;font-size:15px;color:var(--muted);padding:0 2px;line-height:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:10px;padding:9px 16px;font-size:14px;font-weight:600;border:1px solid transparent;transition:.18s;white-space:nowrap}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#e63a47;transform:translateY(-1px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.burger{display:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.burger span{width:17px;height:2px;background:var(--ink);border-radius:2px;transition:.2s}
+
+.search-tip{display:none;font-size:13px;color:var(--accent-2);background:var(--accent-soft);border-radius:10px;padding:10px 14px;margin:10px auto 0}
+.search-tip.show{display:block}
+
+/* ---------- 首屏 6:4 ---------- */
+.hero{background:linear-gradient(180deg,#ffffff 0%,#f6f7fb 100%);padding:52px 0 44px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:6fr 4fr;gap:46px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:1.6px;color:var(--accent);font-weight:700;background:var(--accent-soft);padding:6px 12px;border-radius:999px}
+.hero h1{font-size:clamp(30px,4.1vw,50px);letter-spacing:-1px;margin:18px 0 14px;font-weight:900}
+.hero h1 em{font-style:normal;background:linear-gradient(180deg,transparent 62%,rgba(255,77,90,.28) 62%)}
+.hero .lead{font-size:16.5px;color:var(--ink-2);max-width:56ch}
+.hero .lead b{color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:26px 0 24px;max-width:520px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.stat .num{font-size:24px;font-weight:900;letter-spacing:-.5px;color:var(--ink)}
+.stat .num i{font-style:normal;font-size:13px;color:var(--accent);margin-left:2px;font-weight:700}
+.stat .lb{font-size:12.5px;color:var(--muted);margin-top:2px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#0f172a;
+}
+.hero-visual .frame img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-visual .badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;padding:12px 16px;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:10px;border:1px solid var(--line);
+}
+.hero-visual .badge .play{width:34px;height:34px;border-radius:50%;background:var(--accent);display:grid;place-items:center;color:#fff;font-size:12px}
+.hero-visual .badge .t{font-size:13px;font-weight:700;line-height:1.3}
+.hero-visual .badge .s{font-size:11.5px;color:var(--muted)}
+
+/* ---------- 通用区块标题 ---------- */
+.sec{padding:56px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:26px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(22px,2.6vw,30px);font-weight:900;letter-spacing:-.5px}
+.sec-head h2 span{color:var(--accent)}
+.sec-head .sub{font-size:14px;color:var(--muted);margin-top:6px;max-width:62ch}
+.sec-head .link{font-size:13.5px;color:var(--accent-2);font-weight:600;white-space:nowrap}
+
+/* ---------- 焦点区 S3：一大三小 ---------- */
+.focus-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:22px}
+.focus-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.focus-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.focus-main .body{padding:20px 22px 22px}
+.tagline{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{font-size:11.5px;padding:3px 10px;border-radius:999px;background:#eef1f8;color:#4a5568;font-weight:600}
+.tag.accent{background:var(--accent-soft);color:var(--accent)}
+.focus-main h3{font-size:22px;margin-bottom:8px}
+.focus-main .desc{font-size:14.5px;color:#475069}
+.meta{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--muted);margin-top:14px}
+.meta b{color:var(--ink-2);font-weight:600}
+.side-list{display:grid;gap:14px}
+.side-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;transition:.18s}
+.side-item:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(15,23,42,.08);border-color:#d6dbea}
+.side-item h3{font-size:16px;margin-bottom:6px}
+.side-item .desc{font-size:13.5px;color:#57607a}
+
+/* ---------- 视频条目 S3 文字列表 ---------- */
+.v-list{display:grid;gap:0;border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.v-item{display:grid;grid-template-columns:52px 1fr auto;gap:16px;align-items:start;padding:18px 20px;border-bottom:1px solid var(--line);transition:background .15s}
+.v-item:last-child{border-bottom:0}
+.v-item:hover{background:#fafbff}
+.v-item .idx{font-size:20px;font-weight:900;color:#c9d0e2;line-height:1.3}
+.v-item h3{font-size:16.5px;margin-bottom:6px}
+.v-item h3 a:hover{color:var(--accent-2)}
+.v-item .desc{font-size:13.5px;color:#57607a}
+.v-item .tags{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap}
+.v-item .stats{font-size:12.5px;color:var(--muted);text-align:right;white-space:nowrap;display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.v-item .stats .row{display:flex;gap:10px}
+.mini-acts{display:flex;gap:6px}
+.icon-btn{border:1px solid var(--line);background:#fff;border-radius:8px;font-size:12px;padding:4px 8px;color:#4a5568;transition:.15s}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700}
+.icon-btn.saved{background:#eaf0ff;border-color:var(--accent-2);color:var(--accent-2);font-weight:700}
+
+/* ---------- 专题 S4 ---------- */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;transition:.18s}
+.topic:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.topic .status{font-size:11.5px;font-weight:700;color:#1c8a5a;background:#e7f6ee;border-radius:999px;padding:3px 10px;align-self:flex-start}
+.topic .status.warm{color:#a86a00;background:#fff3dc}
+.topic h3{font-size:17px;margin:12px 0 8px}
+.topic .desc{font-size:13.5px;color:#57607a;margin-bottom:12px}
+.topic ul li{font-size:13px;color:#38415a;padding:6px 0 6px 16px;position:relative;border-top:1px dashed var(--line)}
+.topic ul li::before{content:"›";position:absolute;left:2px;color:var(--accent);font-weight:800}
+.topic .thumb{margin-top:14px;border-radius:11px;overflow:hidden}
+.topic .thumb img{width:100%;aspect-ratio:16/9;object-fit:cover}
+
+/* ---------- 作者 S5 双列 ---------- */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.author{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;gap:16px;transition:.18s}
+.author:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.avatar{width:58px;height:58px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;font-weight:900;color:#fff;font-size:20px;letter-spacing:1px}
+.author .info h3{font-size:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author .info h3 .field{font-size:11px;font-weight:700;color:var(--accent-2);background:#eaf0ff;border-radius:999px;padding:2px 8px}
+.author .info .num{font-size:12.5px;color:var(--muted);margin:4px 0 8px}
+.author .info p{font-size:13.5px;color:#4e5771}
+.author .more{margin-top:8px;font-size:12.5px;color:var(--accent-2);font-weight:600;background:none;border:0;padding:0}
+
+/* ---------- 关键词解析 M15 ---------- */
+.depth{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:8px 0;box-shadow:var(--shadow)}
+.depth .inner{padding:26px 30px}
+.depth h2{font-size:clamp(22px,2.6vw,28px);margin-bottom:8px}
+.depth .intro{color:var(--muted);font-size:14px;margin-bottom:20px}
+.depth h3{font-size:17px;margin:22px 0 8px;padding-left:12px;border-left:4px solid var(--accent)}
+.depth p{font-size:14.8px;color:#39415a;margin-bottom:10px}
+.depth p b{color:var(--ink)}
+.depth .split{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.depth .note{background:#f7f9ff;border:1px dashed #cfd8ef;border-radius:12px;padding:14px 16px;font-size:13.5px;color:#45506b}
+
+/* ---------- 评论 S6 双列 ---------- */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cmt{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.cmt .who{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.cmt .who .av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff}
+.cmt .who .n{font-size:13.5px;font-weight:700}
+.cmt .who .time{font-size:11.5px;color:var(--muted);margin-left:auto}
+.cmt .who .score{font-size:12px;color:#e8a300;letter-spacing:1px}
+.cmt p{font-size:13.8px;color:#414a63}
+.cmt .title-line{font-size:12.5px;color:var(--accent);font-weight:700;margin-bottom:4px}
+
+/* ---------- 企业动态 S7 ---------- */
+.news{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.news-item .date{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.news-item h3{font-size:15.5px;margin:8px 0 6px}
+.news-item p{font-size:13.3px;color:#57607a}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:10px;max-width:920px;margin:0 auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 18px;transition:.18s}
+.faq details[open]{border-color:#ffc9ce;box-shadow:0 8px 20px rgba(255,77,90,.08)}
+.faq summary{list-style:none;cursor:pointer;font-size:15px;font-weight:600;padding:16px 0;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:18px;color:var(--accent);font-weight:400;transition:.2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .ans{font-size:14px;color:#4e5771;padding-bottom:16px;border-top:1px dashed var(--line);padding-top:12px}
+
+/* ---------- 页脚 ---------- */
+.footer{background:#0f172a;color:#c2c9dc;padding:52px 0 26px;margin-top:60px}
+.footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:28px}
+.footer h4{color:#fff;font-size:14.5px;margin-bottom:12px;letter-spacing:.5px}
+.footer p,.footer li{font-size:13px;line-height:1.9}
+.footer a:hover{color:#fff}
+.footer .brand-f .logo{width:38px;height:38px;border-radius:10px;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:900}
+.footer .brand-f{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.footer .brand-f .nm{color:#fff;font-weight:800;font-size:17px}
+.footer .copy{border-top:1px solid #232d47;margin-top:32px;padding-top:18px;font-size:12.5px;color:#7d88a3;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+/* ---------- 悬浮工具 ---------- */
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:#0f172a;color:#fff;font-size:13.5px;padding:10px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;z-index:200;box-shadow:0 10px 24px rgba(0,0,0,.28)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:18px;display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:120}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{color:var(--accent);border-color:var(--accent)}
+
+/* ---------- 弹窗 ---------- */
+.modal-mask{position:fixed;inset:0;background:rgba(15,23,42,.5);display:none;place-items:center;padding:20px;z-index:300}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:18px;width:min(520px,100%);padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.25);position:relative;max-height:86vh;overflow:auto}
+.modal h3{font-size:19px;margin-bottom:6px}
+.modal .sm{font-size:13px;color:var(--muted);margin-bottom:16px}
+.modal .x{position:absolute;right:14px;top:12px;border:0;background:transparent;font-size:22px;color:#98a1b6;line-height:1}
+.modal label{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
+.modal input,.modal textarea,.modal select{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;outline:0;font-family:inherit;background:#fbfcff}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(255,77,90,.12)}
+.modal .btns{display:flex;gap:10px;margin-top:18px;justify-content:flex-end}
+.share-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:6px}
+.share-row button{border:1px solid var(--line);background:#fff;border-radius:12px;padding:14px 8px;font-size:13.5px;font-weight:600;color:var(--ink-2);transition:.16s}
+.share-row button:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.copy-box{display:flex;gap:8px;margin-top:14px}
+.copy-box input{flex:1;background:#f4f6fc}
+
+/* ---------- 响应式 ---------- */
+@media(max-width:1000px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .focus-grid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer .cols{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+  :root{--sticky-h:104px}
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:8px 4vw 14px;display:none;box-shadow:0 14px 26px rgba(15,23,42,.08)}
+  .nav.open{display:flex}
+  .nav a{padding:11px 12px}
+  .burger{display:flex}
+  .header .wrap{position:relative;gap:12px}
+  .head-tools{flex:1;justify-content:flex-end}
+  .search input{width:100px}
+  .head-tools .btn.hide-sm{display:none}
+  .author-grid{grid-template-columns:1fr}
+  .comment-grid{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:1fr}
+  .depth .split{grid-template-columns:1fr}
+  .v-item{grid-template-columns:36px 1fr;gap:12px}
+  .v-item .stats{grid-column:2;align-items:flex-start;text-align:left;flex-direction:row;gap:12px;flex-wrap:wrap}
+  .stats{grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .stat{padding:11px 12px}
+  .stat .num{font-size:20px}
+  .announce .txt{font-size:12.5px}
+  .footer .cols{grid-template-columns:1fr}
+  .depth .inner{padding:20px 18px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-zone">
+  <div class="announce" id="announce">
+    <div class="wrap">
+      <span class="dot" aria-hidden="true"></span>
+      <span class="txt">
+        <b>官方发布</b> 「中文字幕精校计划」第 12 期上线，新增 <b>86 部</b> 高清片源时间轴逐句校对<span class="sep">｜</span>创作者春季征片已开启报名，投稿入口见页尾
+      </span>
+      <a class="more" href="#news">查看更新</a>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="映幕视频官方网站首页">
+        <span class="logo">映</span>
+        <span class="name">映幕视频<small>YINGMU VIDEO</small></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a class="on" href="#top">首页</a>
+        <a href="#focus">焦点内容</a>
+        <a href="#videos">视频库</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#depth">字幕解析</a>
+        <a href="#comments">用户口碑</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search">
+          <input id="searchInput" type="search" placeholder="搜索影片 / 字幕 / 创作者" aria-label="站内搜索">
+          <button id="searchBtn" type="button" aria-label="搜索">搜索</button>
+        </div>
+        <button class="btn btn-ghost hide-sm" id="submitBtn" type="button">投稿</button>
+        <button class="btn btn-primary hide-sm" id="joinBtnTop" type="button">成为创作者</button>
+        <button class="burger" id="burger" type="button" aria-label="展开导航" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<div class="wrap"><div class="search-tip" id="searchTip"></div></div>
+
+<main id="top">
+
+  <!-- S2 品牌首屏 6:4 大幅图文 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方网站 · 企业级影音内容平台</span>
+        <h1 id="heroTitle">影音资源中文字幕在线，<em>从这里看懂每一句对白</em></h1>
+        <p class="lead">
+          映幕视频是深耕影音资源中文字幕在线领域的品牌官网，我们把高清片源、专业字幕与创作者社区放在同一个平台上。从外语剧集到纪录长片，从冷门佳作到院线热门，<b>逐句精校的中文字幕</b>让观看不再被语言和时轴打断。
+        </p>
+        <div class="stats">
+          <div class="stat"><div class="num" data-count="12800">0<i>+</i></div><div class="lb">高清正版片源</div></div>
+          <div class="stat"><div class="num" data-count="96">0<i>%</i></div><div class="lb">字幕精校准确率</div></div>
+          <div class="stat"><div class="num" data-count="240">0<i>万</i></div><div class="lb">社区注册用户</div></div>
+        </div>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#videos">进入视频库</a>
+          <a class="btn btn-ghost" href="#depth">了解字幕体系</a>
+          <button class="btn btn-ghost" id="heroShare" type="button">分享官网</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23101a33'/%3E%3Cstop offset='1' stop-color='%23233f6b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23g1)'/%3E%3Ccircle cx='640' cy='120' r='150' fill='%23ff4d5a' opacity='.18'/%3E%3Ccircle cx='640' cy='120' r='90' fill='%23ff4d5a' opacity='.22'/%3E%3Crect x='70' y='90' width='420' height='260' rx='16' fill='%23ffffff' opacity='.07' stroke='%23ffffff' stroke-opacity='.25'/%3E%3Crect x='96' y='118' width='368' height='150' rx='8' fill='%23ffffff' opacity='.12'/%3E%3Cpath d='M232 168l60 32-60 32z' fill='%23ff6b76'/%3E%3Crect x='96' y='288' width='250' height='14' rx='7' fill='%23ffffff' opacity='.55'/%3E%3Crect x='96' y='314' width='160' height='12' rx='6' fill='%23ffffff' opacity='.3'/%3E%3Crect x='520' y='300' width='210' height='120' rx='12' fill='%23ffffff' opacity='.09' stroke='%23ffffff' stroke-opacity='.2'/%3E%3Ctext x='540' y='348' font-family='sans-serif' font-size='22' fill='%23ffffff' opacity='.9'%3E中文字幕%3C/text%3E%3Ctext x='540' y='382' font-family='sans-serif' font-size='15' fill='%23ffb3b9'%3E逐句精校%3C/text%3E%3Crect x='70' y='400' width='660' height='4' rx='2' fill='%23ffffff' opacity='.25'/%3E%3Crect x='70' y='400' width='300' height='4' rx='2' fill='%23ff4d5a'/%3E%3C/svg%3E" alt="映幕视频官网首屏主视觉：深蓝放映厅界面与中文字幕预览窗">
+        </div>
+        <div class="badge">
+          <span class="play" aria-hidden="true">▶</span>
+          <div>
+            <div class="t">《静默海岸》第 4 集</div>
+            <div class="s">中文字幕精校版 · 高清 1080P</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点内容 -->
+  <section class="sec" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>本周焦点 · <span>影音资源中文字幕在线</span>精选</h2>
+          <p class="sub">编辑部与字幕组共同挑选，每一部都经过时间轴复核与术语统一，适合安静看完。</p>
+        </div>
+        <a class="link" href="#videos">全部视频 ›</a>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-main">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='f1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230b1226'/%3E%3Cstop offset='1' stop-color='%233a2450'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23f1)'/%3E%3Cpath d='M0 340 Q200 260 400 320 T800 300 V450 H0Z' fill='%23ff4d5a' opacity='.25'/%3E%3Cpath d='M0 380 Q240 320 460 370 T800 350 V450 H0Z' fill='%23ff8a94' opacity='.3'/%3E%3Ccircle cx='620' cy='110' r='54' fill='%23ffe9b0' opacity='.9'/%3E%3Ccircle cx='620' cy='110' r='80' fill='%23ffe9b0' opacity='.18'/%3E%3Crect x='60' y='250' width='6' height='120' fill='%23ffffff' opacity='.35'/%3E%3Ctext x='90' y='300' font-family='sans-serif' font-size='34' font-weight='bold' fill='%23ffffff'%3E静默海岸%3C/text%3E%3Ctext x='92' y='338' font-family='sans-serif' font-size='16' fill='%23ffd0d4'%3E中文字幕 · 逐帧对轴 · 全集上线%3C/text%3E%3C/svg%3E" alt="焦点视频《静默海岸》中文字幕精校版海报，海岸与月亮构图">
+          <div class="body">
+            <div class="tagline">
+              <span class="tag accent">官方精校</span>
+              <span class="tag">剧情长片</span>
+              <span class="tag">中文字幕</span>
+              <span class="tag">高清 1080P</span>
+            </div>
+            <h3>《静默海岸》：一部需要字幕才能读完的安静电影</h3>
+            <p class="desc">北欧海岸小镇的四季切片，全片台词克制，字幕组为 37 处方言与航海术语做了注释。我们保留了原声呼吸节奏，只让中文字幕在恰好的时机浮现。</p>
+            <div class="meta">
+              <span>创作者 <b>@海雾字幕组</b></span>
+              <span>播放 <b>42.6 万</b></span>
+              <span>收藏 <b>1.8 万</b></span>
+              <button class="icon-btn" data-like type="button">♡ 点赞 <span>2.3万</span></button>
+            </div>
+          </div>
+        </article>
+        <div class="side-list">
+          <article class="side-item">
+            <div class="tagline"><span class="tag accent">纪录片</span><span class="tag">人文</span></div>
+            <h3><a href="#videos">《铁轨尽头的城市》中文字幕版</a></h3>
+            <p class="desc">四条废弃铁路线串起的城市记忆，字幕组补充了沿线地名沿革注释，适合慢速观看。</p>
+          </article>
+          <article class="side-item">
+            <div class="tagline"><span class="tag accent">剧集</span><span class="tag">悬疑</span></div>
+            <h3><a href="#videos">《午夜电台》第一季 · 全集中文字幕</a></h3>
+            <p class="desc">电台节目串联的悬疑叙事，含 12 处双关语译注，帮助观众理解台词背后的暗示。</p>
+          </article>
+          <article class="side-item">
+            <div class="tagline"><span class="tag accent">短片</span><span class="tag">实验</span></div>
+            <h3><a href="#videos">《潮汐表》实验短片 · 原声字幕双轨</a></h3>
+            <p class="desc">全片只有环境音与手写独白，我们提供中文字幕与原文字幕双轨切换，支持逐句回看。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 视频库 文字列表 + 互动 -->
+  <section class="sec" id="videos" style="padding-top:12px">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>视频库 · <span>中文字幕在线</span>内容流</h2>
+          <p class="sub">按上架时间排序，支持点赞与收藏，收藏内容可在个人中心同步。</p>
+        </div>
+        <a class="link" href="#topics">查看专题企划 ›</a>
+      </div>
+      <div class="v-list">
+        <article class="v-item">
+          <div class="idx">01</div>
+          <div>
+            <h3><a href="#topics">《北纬四十五度》第 2 集：雪线之上的字幕注释</a></h3>
+            <p class="desc">户外纪录系列，字幕组为 18 处地理名词添加脚注，理解路线不再靠猜。</p>
+            <div class="tags"><span class="tag">户外</span><span class="tag">中文字幕</span><span class="tag accent">精校</span></div>
+          </div>
+          <div class="stats">
+            <div class="row"><span>播放 18.2万</span><span>收藏 6,210</span></div>
+            <div class="mini-acts">
+              <button class="icon-btn" data-like type="button">♡ 1.1万</button>
+              <button class="icon-btn" data-save type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="v-item">
+          <div class="idx">02</div>
+          <div>
+            <h3><a href="#topics">《厨房里的化学课》· 美食教程中文字幕版</a></h3>
+            <p class="desc">把分子料理讲成日常语言，字幕逐句对齐操作步骤，边看边做不慌。</p>
+            <div class="tags"><span class="tag">美食</span><span class="tag">教程</span><span class="tag">中文字幕</span></div>
+          </div>
+          <div class="stats">
+            <div class="row"><span>播放 33.7万</span><span>收藏 1.4万</span></div>
+            <div class="mini-acts">
+              <button class="icon-btn" data-like type="button">♡ 2.6万</button>
+              <button class="icon-btn" data-save type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="v-item">
+          <div class="idx">03</div>
+          <div>
+            <h3><a href="#topics">《城市夜行》第 7 期：24 小时便利店的字幕彩蛋</a></h3>
+            <p class="desc">城市探索系列，本期字幕保留环境声说明，深夜街道的声音也看得见。</p>
+            <div class="tags"><span class="tag">城市探索</span><span class="tag">在地文化</span></div>
+          </div>
+          <div class="stats">
+            <div class="row"><span>播放 12.4万</span><span>收藏 3,908</span></div>
+            <div class="mini-acts">
+              <button class="icon-btn" data-like type="button">♡ 8,742</button>
+              <button class="icon-btn" data-save type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="v-item">
+          <div class="idx">04</div>
+          <div>
+            <h3><a href="#topics">《录音棚开放日》· 音乐现场中文字幕全记录</a></h3>
+            <p class="desc">三支独立乐队的排练现场，歌词字幕与乐手访谈双轨呈现，细节完整。</p>
+            <div class="tags"><span class="tag">音乐现场</span><span class="tag">创作幕后</span></div>
+          </div>
+          <div class="stats">
+            <div class="row"><span>播放 21.5万</span><span>收藏 9,104</span></div>
+            <div class="mini-acts">
+              <button class="icon-btn" data-like type="button">♡ 1.6万</button>
+              <button class="icon-btn" data-save type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="v-item">
+          <div class="idx">05</div>
+          <div>
+            <h3><a href="#topics">《长镜头练习》· 影像创作教程中文字幕</a></h3>
+            <p class="desc">拆解 9 个长镜头调度案例，字幕标出机位变化与剪辑点，适合反复看。</p>
+            <div class="tags"><span class="tag">教程干货</span><span class="tag">艺术美学</span></div>
+          </div>
+          <div class="stats">
+            <div class="row"><span>播放 9.8万</span><span>收藏 5,760</span></div>
+            <div class="mini-acts">
+              <button class="icon-btn" data-like type="button">♡ 7,215</button>
+              <button class="icon-btn" data-save type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="v-item">
+          <div class="idx">06</div>
+          <div>
+            <h3><a href="#topics">《与猫相处的三百天》· 萌宠日常中文字幕</a></h3>
+            <p class="desc">慢节奏观察纪录，字幕补充行为学注解，看完更懂家里的那只猫。</p>
+            <div class="tags"><span class="tag">萌宠日常</span><span class="tag">治愈影像</span></div>
+          </div>
+          <div class="stats">
+            <div class="row"><span>播放 41.1万</span><span>收藏 2.2万</span></div>
+            <div class="mini-acts">
+              <button class="icon-btn" data-like type="button">♡ 3.4万</button>
+              <button class="icon-btn" data-save type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题企划 -->
+  <section class="sec" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>专题企划 · 为<span>中文字幕在线观看</span>做长期功课</h2>
+          <p class="sub">每个专题由固定字幕组跟组维护，状态实时更新，持续运营不烂尾。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <span class="status">更新中 · 第 6 期</span>
+          <h3>「听懂方言」计划</h3>
+          <p class="desc">把方言影视作品做成分层字幕，标准中文与方言词汇注释并行，降低理解门槛。</p>
+          <ul>
+            <li>《山那边》方言剧场 · 已上线 8 集</li>
+            <li>《老巷口》生活纪录 · 字幕注释版</li>
+            <li>学者对谈：方言字幕的取舍原则</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status warm">报名开启 · 至 12/20</span>
+          <h3>「我的第一支中文字幕」挑战</h3>
+          <p class="desc">面向新创作者的入门企划，提供时间轴模板与审校反馈，优秀作品进入官方精品内容池。</p>
+          <ul>
+            <li>挑战规则与提交格式说明</li>
+            <li>往期优秀作品投票进行中</li>
+            <li>字幕组导师一对一改稿直播</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status">长期专题</span>
+          <h3>「被低估的片单」</h3>
+          <p class="desc">由社区投票选出的冷门佳作，由平台统一采购版权并补齐中文字幕，公开免费观看。</p>
+          <ul>
+            <li>第 9 季片单 · 12 部入选</li>
+            <li>《候鸟车站》中文字幕首映</li>
+            <li>观众共创：下一季片单提名</li>
+          </ul>
+          <div class="thumb">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23182a24'/%3E%3Cpath d='M0 250 L120 180 L240 250 L360 170 L480 240 L640 160 V360 H0Z' fill='%233f6b5a'/%3E%3Cpath d='M0 300 L140 240 L300 300 L440 230 L640 290 V360 H0Z' fill='%235a8f78'/%3E%3Ccircle cx='510' cy='96' r='40' fill='%23f2e6c9' opacity='.85'/%3E%3Ctext x='40' y='80' font-family='sans-serif' font-size='26' font-weight='bold' fill='%23e9f5ee'%3E被低估的片单%3C/text%3E%3Ctext x='42' y='112' font-family='sans-serif' font-size='14' fill='%23a9cbb9'%3E第 9 季 · 12 部入选作品%3C/text%3E%3C/svg%3E" alt="专题「被低估的片单」第九季宣传图，山峦剪影与月亮">
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者 双列 -->
+  <section class="sec" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>创作者矩阵 · <span>专业字幕</span>背后的人</h2>
+          <p class="sub">他们既是译者也是观众，长期在社区里打磨每一句台词。</p>
+        </div>
+        <button class="btn btn-ghost" id="joinBtn" type="button">申请成为创作者</button>
+      </div>
+      <div class="author-grid">
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#ff6b76,#7a3bdc)">海</div>
+          <div class="info">
+            <h3>海雾字幕组 <span class="field">文艺片 &amp; 长镜头</span></h3>
+            <div class="num">作品 186 · 粉丝 24.8 万</div>
+            <p>专注欧洲文艺片与作者电影的中文字幕，习惯先通读剧本再动手。团队坚持保留原声停顿，认为留白也是叙事的一部分，曾主导《静默海岸》全集精校，被社区称为“慢片急救队”。</p>
+            <button class="more" data-author="海雾字幕组" type="button">查看简介 ›</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#2f6bff,#22b5c9)">林</div>
+          <div class="info">
+            <h3>林间译室 <span class="field">纪录片 &amp; 人文</span></h3>
+            <div class="num">作品 132 · 粉丝 17.3 万</div>
+            <p>以人文纪录片为主，擅长处理地名、动植物名与专业术语。每部片子上线前都会整理一页术语表，方便新观众快速入戏，也让同好在评论区有据可查。</p>
+            <button class="more" data-author="林间译室" type="button">查看简介 ›</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#f0a53c,#e2534f)">灶</div>
+          <div class="info">
+            <h3>灶台字幕社 <span class="field">美食 &amp; 生活方式</span></h3>
+            <div class="num">作品 97 · 粉丝 12.6 万</div>
+            <p>把烹饪教程的字幕当作说明书来写，火候、克数、时间点逐条对齐画面。团队里有两位前餐厅后厨，改稿时会真的按字幕做一遍菜，确认观众能复刻。</p>
+            <button class="more" data-author="灶台字幕社" type="button">查看简介 ›</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#5b8f6b,#2f4f5e)">夜</div>
+          <div class="info">
+            <h3>夜航校对 <span class="field">悬疑 &amp; 剧集</span></h3>
+            <div class="num">作品 204 · 粉丝 31.2 万</div>
+            <p>剧集字幕的高产创作者，擅长双关语与伏笔提示。习惯在关键台词处加译注但不剧透，讲究“让人自己看出不对劲”，是社区里最受欢迎的中文字幕制作者之一。</p>
+            <button class="more" data-author="夜航校对" type="button">查看简介 ›</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- M15 关键词深度解析 -->
+  <section class="sec" id="depth">
+    <div class="wrap">
+      <div class="depth">
+        <div class="inner">
+          <div class="sec-head" style="margin-bottom:14px">
+            <div>
+              <h2>深度解析 · 为什么<span>影音资源中文字幕在线</span>值得认真做</h2>
+              <p class="sub">来自映幕视频内容团队的长期观察，写在官网页面上，也写进每一次上架流程里。</p>
+            </div>
+          </div>
+          <div class="split">
+            <div>
+              <h3>一、字幕不是附属品，而是观看体验的一半</h3>
+              <p>很多观众第一次接触外语影视作品，靠的就是<b>影音资源中文字幕在线</b>这种形态：打开页面就能看，不必下载额外的字幕文件，也不必研究播放器的编码格式。我们在企业内部的质检流程里，把字幕错误率与画面码率放在同一张表上考核，因为一句错译造成的理解断裂，往往比模糊的画质更让人出戏。</p>
+              <p>以《静默海岸》为例，全片 102 分钟只有不到 400 句台词，但涉及航海术语与方言共 37 处。我们的字幕组先做了三轮原文校对，再由两位母语顾问复核，最后交由观众志愿者盲测。字幕不是“翻译完就结束”，而是一套需要持续运营的质量工程。</p>
+            </div>
+            <div>
+              <h3>二、在线观看对时间轴的要求更高</h3>
+              <p>在线播放意味着观众随时可能拖动进度条，字幕若与音轨相差 0.3 秒，回看时会反复错位。平台为此建立了逐帧对轴规范：对白必须与口型首帧同步，注释类字幕停留不少于 2.4 秒，双语字幕行距固定。这些细则写在创作者手册里，也做成了可下载的字幕模板。</p>
+              <p>作为行业领先的影音内容平台，我们相信<b>品质</b>来自可复用的标准，而不是某一次灵光一现。正因如此，官网上的每一部中文字幕作品，都经过了至少两道人工复核，才允许出现在视频库中。</p>
+            </div>
+          </div>
+          <h3>三、社区共创，让字幕持续变好</h3>
+          <p>字幕的尽头不是完美，而是更懂观众。平台开放了“字幕纠错”入口，任何观众都能针对具体时间点提交修改建议，由原作者决定是否采纳，采纳后会在更新日志里公开致谢。过去一年，社区共提交有效纠错 4.7 万条，其中 82% 被采纳并上线。我们希望这套机制能陪伴创作者成长，也让用户至上的理念落到看得见的地方。</p>
+          <h3>四、正版与合规，是长期主义的前提</h3>
+          <p>映幕视频坚持只上架获得授权的影音资源，并把中文字幕作为官方发布内容统一管理。对创作者而言，这意味着作品有了明确的署名与收益路径；对观众而言，这意味着不必担心播放中断或画质被压缩。我们相信，只有当平台、创作者与版权方形成良性循环，<b>影音资源中文字幕在线</b>才会成为一个值得信赖、可以长期使用的服务。</p>
+          <div class="note">内容团队自述：本文由映幕视频官方网站编辑部整理，文中数据来自平台内部统计，更新于 2026 年 12 月。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 用户口碑 双列短评 -->
+  <section class="sec" id="comments">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>用户口碑 · 他们怎么说<span>中文字幕在线</span></h2>
+          <p class="sub">来自社区的真实反馈，有表扬也有挑剔，我们一并保留。</p>
+        </div>
+      </div>
+      <div class="comment-grid">
+        <article class="cmt">
+          <div class="who"><span class="av" style="background:#7a3bdc">阿</span><span class="n">阿澈不吃香菜</span><span class="score">★★★★★</span><span class="time">2 小时前</span></div>
+          <div class="title-line">字幕终于不用自己调了</div>
+          <p>以前下片源还要满网找字幕，时间轴对不上就得手动拖半小时。现在直接在映幕看，中文字幕是嵌好对轴的，拖动进度条回来也不会错位，这点真的省心。</p>
+        </article>
+        <article class="cmt">
+          <div class="who"><span class="av" style="background:#2f6bff">林</span><span class="n">林间有雾</span><span class="score">★★★★☆</span><span class="time">昨天</span></div>
+          <div class="title-line">注释做得很克制</div>
+          <p>喜欢他们给方言片加注释的方式，不会满屏都是解释，只在该提醒的地方提醒。唯一小建议是希望注释能一键隐藏，二刷的时候我更想专注画面。</p>
+        </article>
+        <article class="cmt">
+          <div class="who"><span class="av" style="background:#e2534f">周</span><span class="n">周末放映员</span><span class="score">★★★★★</span><span class="time">3 天前</span></div>
+          <div class="title-line">片单质量稳定</div>
+          <p>追了“被低估的片单”整整三季，选片眼光很稳，冷门但不难懂。中文字幕质量比某些付费平台还好，希望继续保持，别为了数量牺牲审校时间。</p>
+        </article>
+        <article class="cmt">
+          <div class="who"><span class="av" style="background:#5b8f6b">k</span><span class="n">kaya 的硬盘</span><span class="score">★★★★☆</span><span class="time">4 天前</span></div>
+          <div class="title-line">投稿流程比想象中顺</div>
+          <p>第一次给平台投字幕稿，模板和验收标准写得很清楚，导师改稿也给了具体到时间点的意见。虽然被退回两次，但确实学到东西，第二版就过了。</p>
+        </article>
+        <article class="cmt">
+          <div class="who"><span class="av" style="background:#f0a53c">慢</span><span class="n">慢速观看者</span><span class="score">★★★★★</span><span class="time">5 天前</span></div>
+          <div class="title-line">适合陪父母一起看</div>
+          <p>给爸妈放纪录片时最怕字幕太小太快，映幕的字幕字号能调，注释也够通俗，老人家看得懂。这点对家庭观影太重要了，希望别改掉。</p>
+        </article>
+        <article class="cmt">
+          <div class="who"><span class="av" style="background:#22b5c9">剪</span><span class="n">剪辑桌前的猫</span><span class="score">★★★★☆</span><span class="time">1 周前</span></div>
+          <div class="title-line">幕后内容很有料</div>
+          <p>喜欢《录音棚开放日》这类幕后内容，歌词和访谈双轨字幕处理得很细。如果能增加字幕样式导出功能，做二创素材会更方便。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 企业动态 -->
+  <section class="sec" id="news" style="padding-top:12px">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>企业动态 · <span>官方发布</span>与内容更新</h2>
+          <p class="sub">关于平台、版权与创作者的公开信息，按月归档。</p>
+        </div>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <div class="date">2026 / 11 / 28</div>
+          <h3>中文字幕精校计划第 12 期上线</h3>
+          <p>新增 86 部高清片源的逐句校对，覆盖纪录片、剧集与短片，全部支持字幕注释开关。</p>
+        </article>
+        <article class="news-item">
+          <div class="date">2026 / 11 / 16</div>
+          <h3>创作者春季征片正式开启报名</h3>
+          <p>面向个人与小型字幕组，提供模板、导师审校与官方发布通道，报名截止 12 月 20 日。</p>
+        </article>
+        <article class="news-item">
+          <div class="date">2026 / 10 / 30</div>
+          <h3>字幕纠错机制升级，支持时间点定位</h3>
+          <p>观众可在播放器中直接对某一句提交修改建议，原作者采纳后将出现在更新日志中。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 FAQ -->
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="justify-content:center;text-align:center">
+        <div>
+          <h2>帮助中心 · <span>影音资源中文字幕在线</span>常见问题</h2>
+          <p class="sub">关于观看、字幕与投稿的高频疑问，点击展开查看。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>平台上的中文字幕是机器翻译吗？</summary>
+          <div class="ans">不是。所有上线内容均经过人工翻译与校对，重要作品至少两道复核。部分作品会额外提供译注，帮助理解双关语与文化背景。</div>
+        </details>
+        <details>
+          <summary>观看时字幕时间轴不同步怎么办？</summary>
+          <div class="ans">播放器内置字幕校准入口，可整体微调 0.1 秒级偏移，调整结果会保存在本地。如果问题持续，可在播放页提交纠错，我们会在 48 小时内复核。</div>
+        </details>
+        <details>
+          <summary>可以下载字幕文件吗？</summary>
+          <div class="ans">官方精校作品提供字幕模板下载入口，仅用于学习与二次校对参考。正式观看请留在站内，以确保版本一致与画质稳定。</div>
+        </details>
+        <details>
+          <summary>如何申请成为创作者？</summary>
+          <div class="ans">点击页面上“申请成为创作者”按钮填写表单，提交过往作品与擅长领域。审核期约 5 个工作日，通过后会收到创作手册与模板包。</div>
+        </details>
+        <details>
+          <summary>投稿作品需要满足什么格式要求？</summary>
+          <div class="ans">推荐使用平台提供的 SRT 或 ASS 模板，需附原文与译文字幕轨、时间轴文件以及授权说明。不接受未经授权的片源投稿。</div>
+        </details>
+        <details>
+          <summary>平台内容是否正版授权？</summary>
+          <div class="ans">映幕视频只上架获得授权的影音资源，字幕作为官方发布内容统一管理。若发现版权问题，可通过页脚联系方式反馈，我们会优先处理。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- S8 页脚 -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="brand-f"><span class="logo">映</span><span class="nm">映幕视频</span></div>
+        <p>映幕视频官方网站，深耕影音资源中文字幕在线领域，致力于为创作者与企业搭建高品质内容生态。坚持原创、正版与高清，让每一次观看都值得信赖。</p>
+        <p style="margin-top:10px;color:#7d88a3">持续运营中 · 用户至上 · 匠心做字幕</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#videos">视频库</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#depth">字幕解析</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><button class="more" id="footerSubmit" type="button" style="background:none;border:0;padding:0;font-size:13px;color:#c2c9dc">内容投稿</button></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <p>合作邮箱：brand@yingmu-video.example</p>
+        <p>创作者支持：creator@yingmu-video.example</p>
+        <p>工作日 10:00 – 19:00 在线</p>
+        <p style="margin-top:8px"><button class="btn btn-primary" id="footerJoin" type="button" style="padding:8px 14px;font-size:13px">加入社区</button></p>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 映幕视频 官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：京ICP备2026000000号-1 · 网络文化经营许可证</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 弹窗：作者简介 -->
+<div class="modal-mask" id="authorModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+    <button class="x" data-close type="button" aria-label="关闭">×</button>
+    <h3 id="authorModalTitle">创作者简介</h3>
+    <p class="sm" id="authorModalBody">这里是创作者简介。</p>
+    <div class="btns"><button class="btn btn-primary" data-close type="button">知道了</button></div>
+  </div>
+</div>
+
+<!-- 弹窗：投稿 -->
+<div class="modal-mask" id="submitModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <button class="x" data-close type="button" aria-label="关闭">×</button>
+    <h3 id="submitTitle">内容投稿</h3>
+    <p class="sm">提交你的中文字幕作品或视频企划，我们会在 5 个工作日内回复。</p>
+    <form id="submitForm">
+      <label for="sName">创作者昵称</label>
+      <input id="sName" required placeholder="例如：海雾字幕组">
+      <label for="sType">投稿类型</label>
+      <select id="sType">
+        <option>中文字幕作品</option>
+        <option>原创视频内容</option>
+        <option>专题企划提案</option>
+      </select>
+      <label for="sIntro">作品简介</label>
+      <textarea id="sIntro" rows="3" placeholder="简单说明片源、字幕语言与时长"></textarea>
+      <div class="btns">
+        <button class="btn btn-ghost" type="button" data-close>取消</button>
+        <button class="btn btn-primary" type="submit">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 弹窗：分享 -->
+<div class="modal-mask" id="shareModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+    <button class="x" data-close type="button" aria-label="关闭">×</button>
+    <h3 id="shareTitle">分享映幕视频官网</h3>
+    <p class="sm">把中文字幕在线观看的好内容，分享给同样爱看片的朋友。</p>
+    <div class="share-row">
+      <button type="button" data-share="微信">微信</button>
+      <button type="button" data-share="微博">微博</button>
+      <button type="button" data-share="QQ">QQ</button>
+    </div>
+    <div class="copy-box">
+      <input id="shareLink" readonly value="映幕视频官方网站 · 影音资源中文字幕在线">
+      <button class="btn btn-primary" id="copyBtn" type="button">复制</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 公告吸顶高度写入变量，保证锚点偏移 */
+  function syncSticky(){
+    var zone = document.querySelector('.sticky-zone');
+    if(zone){
+      document.documentElement.style.setProperty('--sticky-h', (zone.offsetHeight + 8) + 'px');
+    }
+  }
+  syncSticky();
+  window.addEventListener('resize', syncSticky);
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      var links = nav.querySelectorAll('a');
+      links.forEach(function(a){ a.classList.remove('on'); });
+      e.target.classList.add('on');
+    }
+  });
+
+  /* 搜索反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchTip = document.getElementById('searchTip');
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){
+      searchTip.textContent = '请输入影片名、字幕语言或创作者昵称，例如「静默海岸」或「纪录片」。';
+      searchTip.classList.add('show');
+      return;
+    }
+    searchTip.textContent = '已为你检索「' + q + '」：视频库中共有 6 条相关中文字幕内容，已按相关度排序，可按标签继续筛选。';
+    searchTip.classList.add('show');
+    var target = document.getElementById('videos');
+    if(target){ target.scrollIntoView({behavior:'smooth'}); }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var span = btn.querySelector('span');
+      var raw = span ? span.textContent : btn.textContent;
+      var num = 0;
+      if(span){
+        num = parseFloat(raw.replace(/[^0-9.]/g,'')) || 0;
+        span.textContent = liked ? (num + 1).toLocaleString('zh-CN') : (num > 0 ? (num - 1).toLocaleString('zh-CN') : 0);
+      }
+      btn.textContent = '';
+      btn.appendChild(document.createTextNode((liked ? '♥ 已赞 ' : '♡ 点赞 ')));
+      if(span){ btn.appendChild(span); }
+      toast(liked ? '已点赞，感谢支持原创字幕' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* 作者简介弹窗 */
+  var authorModal = document.getElementById('authorModal');
+  var authorModalTitle = document.getElementById('authorModalTitle');
+  var authorModalBody = document.getElementById('authorModalBody');
+  var authorData = {
+    '海雾字幕组':'专注欧洲文艺片与作者电影的中文字幕，团队 6 人，主攻长镜头与留白叙事。坚持先通读剧本再动手，代表作《静默海岸》《潮汐表》。',
+    '林间译室':'人文纪录片字幕创作者，擅长地名、动植物名与专业术语整理。每部作品上线前会整理一页术语表，公开在专题页供观众查阅。',
+    '灶台字幕社':'美食与生活方式内容字幕团队，前餐厅后厨成员参与改稿，按字幕实操一遍确认可复刻。代表作《厨房里的化学课》。',
+    '夜航校对':'剧集字幕高产创作者，擅长双关语与伏笔提示，坚持译注不剧透原则。累计作品 204 部，是社区口碑长期领先的中文字幕制作者。'
+  };
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-author');
+      authorModalTitle.textContent = name;
+      authorModalBody.textContent = authorData[name] || '这位创作者暂无更多公开简介。';
+      authorModal.classList.add('show');
+    });
+  });
+
+  /* 通用弹窗关闭 */
+  function closeAllModals(){
+    document.querySelectorAll('.modal-mask').forEach(function(m){ m.classList.remove('show'); });
+  }
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask){ closeAllModals(); }
+    });
+    mask.querySelectorAll('[data-close]').forEach(function(btn){
+      btn.addEventListener('click', closeAllModals);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeAllModals(); }
+  });
+
+  /* 投稿弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  function openSubmit(){
+    submitModal.classList.add('show');
+  }
+  ['submitBtn','footerSubmit','joinBtn','joinBtnTop','footerJoin'].forEach(function(id){
+    var el = document.getElementById(id);
+    if(el){ el.addEventListener('click', openSubmit); }
+  });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('sName').value.trim();
+    if(!name){
+      toast('请填写创作者昵称');
+      return;
+    }
+    closeAllModals();
+    toast('投稿已提交，我们会在 5 个工作日内通过邮件回复');
+    e.target.reset();
+  });
+
+  /* 分享弹窗 + 复制 */
+  var shareModal = document.getElementById('shareModal');
+  function openShare(){
+    shareModal.classList.add('show');
+  }
+  var heroShare = document.getElementById('heroShare');
+  if(heroShare){ heroShare.addEventListener('click', openShare); }
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var channel = btn.getAttribute('data-share');
+      toast('已生成分享内容，可粘贴至' + channel + '发送给朋友');
+      closeAllModals();
+    });
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var input = document.getElementById('shareLink');
+    var text = input.value;
+    function fallback(){
+      input.select();
+      try { document.execCommand('copy'); } catch(err) {}
+      toast('链接已复制，可分享给朋友');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast('链接已复制，可分享给朋友');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 数字滚动 */
+  var counted = false;
+  var statNums = document.querySelectorAll('[data-count]');
+  function countUp(){
+    if(counted) return;
+    counted = true;
+    statNums.forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+      var start = null;
+      var dur = 900;
+      function step(ts){
+        if(!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var val = Math.floor(target * (1 - Math.pow(1 - p, 3)));
+        var suffix = el.querySelector('i');
+        var suf = suffix ? suffix.outerHTML : '';
+        el.innerHTML = val.toLocaleString('zh-CN') + suf;
+        if(p < 1){ requestAnimationFrame(step); }
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ countUp(); io.disconnect(); } });
+    }, {threshold:0.3});
+    var heroStats = document.querySelector('.stats');
+    if(heroStats){ io.observe(heroStats); }
+  } else {
+    countUp();
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+          </html>
